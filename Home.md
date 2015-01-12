@@ -1,0 +1,14 @@
+Welcome to the PiBox wiki!
+
+## FAQ
+### Q:
+为什么我在download下open aria2没用?
+
+### A:
+你需要先安装aria2.
+
+### Q:
+为什么进网页后提示xxx no found.
+
+### A:
+检查下依赖的环境是否正确安装,apt的时候请注意是否安装到位.
