@@ -11,3 +11,9 @@
 
 ### A:
 检查下依赖的环境是否正确安装,apt的时候请注意是否安装到位.
+
+### Q:
+为什么我application下没东西
+
+### A:
+请注意optional-app和App目录下的readme.
