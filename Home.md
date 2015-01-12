@@ -1,6 +1,5 @@
-Welcome to the PiBox wiki!
-
 ## FAQ
+
 ### Q:
 为什么我在download下open aria2没用?
 
