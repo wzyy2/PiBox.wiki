@@ -4,7 +4,7 @@ Welcome to the HackRF wiki!
 Email me or create an issue
 
 ## Feature 
-* [FAQ](https://github.com/wzyy2/PiBox/wiki/Feature)
+* [Feature](https://github.com/wzyy2/PiBox/wiki/Feature)
 
 ## FAQ 
 * [FAQ](https://github.com/wzyy2/PiBox/wiki/FAQ)
