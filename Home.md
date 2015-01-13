@@ -1,1 +1,11 @@
-Home
+Welcome to the HackRF wiki! 
+
+## How to Help
+Email me or create an issue
+
+## Feature 
+* [FAQ](https://github.com/wzyy2/PiBox/wiki/Feature)
+
+## FAQ 
+* [FAQ](https://github.com/wzyy2/PiBox/wiki/FAQ)
+
