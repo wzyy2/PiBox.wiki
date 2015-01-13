@@ -17,3 +17,6 @@
 
 ### A:
 请注意optional-app和App目录下的readme.
+
+## 已有功能
+webssh,webcam,gpio控制,aria2控制,运行状态查询
