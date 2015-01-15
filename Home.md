@@ -1,4 +1,4 @@
-Welcome to the HackRF wiki! 
+Welcome to the PiBox wiki! 
 
 ## How to Help
 Email me or create an issue
