@@ -7,4 +7,4 @@
 
 ## app
 * webcam
-* GPIO控制（未完成，且仅限树梅派）
+* GPIO控制
