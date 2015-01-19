@@ -4,6 +4,7 @@
 * 集成了web ssh.
 * 资源监视界面.
 * 文件管理器
+* 类似yeelink的本地device数据记录
 
 ## app
 * webcam
