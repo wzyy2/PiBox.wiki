@@ -1,11 +1,11 @@
 ## Feature
 
-* 集成了yyaw,需要配合aria2使用,做下载器.
-* 集成了web ssh.
-* 资源监视界面.
-* 文件管理器
-* 类似yeelink的本地device数据记录
+* yyaw and aria2 control(need aria2 installed).
+* Web ssh.
+* host status monitor.
+* File Browser.
+* Native yeelink
 
 ## app
 * webcam
-* GPIO控制
+* GPIO control.
