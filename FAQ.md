@@ -1,4 +1,9 @@
 ## FAQ
+### Q:
+打开浏览器没反应?
+
+### A:
+检查下log/pihome.log，一般是安装依赖出错了.
 
 ### Q:
 为什么我在download下open aria2没用?
