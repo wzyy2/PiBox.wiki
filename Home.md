@@ -9,3 +9,5 @@ Email me or create an issue
 ## FAQ 
 * [FAQ](https://github.com/wzyy2/PiBox/wiki/FAQ)
 
+## Apply
+
