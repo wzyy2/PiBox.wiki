@@ -1,10 +1,10 @@
 ## Feature
 
 * yyaw and aria2 control(need aria2 installed).
-* Web ssh.
+* web ssh.
 * host status monitor.
-* File Browser.
-* Native iot platform(connect your hardwares to web, like yeelink)
+* file browser.
+* native iot platform(connect your hardwares to web, like yeelink)
 
 ## app
 * webcam
