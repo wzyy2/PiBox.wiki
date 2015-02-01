@@ -4,7 +4,7 @@
 * Web ssh.
 * host status monitor.
 * File Browser.
-* Native yeelink
+* Native iot platform(connect your hardwares to web, like yeelink)
 
 ## app
 * webcam
